@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+*.key
+*.pem
+
+# Logs and generated build output
+*.log
+build/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
