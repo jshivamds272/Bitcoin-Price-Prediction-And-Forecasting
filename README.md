@@ -38,7 +38,3 @@ jupyter lab
 ```
 
 Forecasts are sensitive to market volatility, data selection, and modelling assumptions. This project is for educational purposes only and is not financial or investment advice.
-
-## License
-
-Project code is available under the [MIT License](LICENSE). Market data and third-party services may be subject to separate terms.
